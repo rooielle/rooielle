@@ -1,10 +1,11 @@
 ___  
   
-  <img width="5077" height="3900" alt="Untitled130_20261211191044" src="https://github.com/user-attachments/assets/4bab40b3-4b47-46bc-b700-35dc5383766f" />
+  <img width="5077" height="3900" alt="Untitled130_20261211191650" src="https://github.com/user-attachments/assets/3054b86b-4c1a-4ecc-bcec-565fb014fdd4" />
 
 
 
-  art in prof & readme: me [sonadow](https://rentry.co/sonadowing)
+
+  art in prof & readme: me . rentry—> [sonadow](https://rentry.co/sonadowing)
 
 ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  
  
