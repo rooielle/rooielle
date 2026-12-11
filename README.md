@@ -1,6 +1,7 @@
 ___  
   
-  <img width="5410" height="5410" alt="Untitled96_20261117181924" src="https://github.com/user-attachments/assets/d015ebb2-48b6-4328-ae0e-d8f01a57ae9a" />
+  <img width="5077" height="3900" alt="Untitled130_20261211191044" src="https://github.com/user-attachments/assets/4bab40b3-4b47-46bc-b700-35dc5383766f" />
+
 
 
   art in prof & readme: me [sonadow](https://rentry.co/sonadowing)
