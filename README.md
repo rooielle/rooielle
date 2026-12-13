@@ -6,7 +6,7 @@ ___
 
 
 
-  art in prof & readme: me . rentry—> [sonadow](https://rentry.co/sonadowing)
+  art in prof & readme: me . 
 
 ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  
  
