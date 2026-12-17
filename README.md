@@ -11,7 +11,7 @@
 ⠀ ⠀ ⠀ ⠀  ⠀⠀⠀ ⠀⠀ ⠀⠀⠀ ⠀⠀⠀art in prof & readme: me . 
 
 ⠀  ⠀ ⠀ ⠀  ⠀ ⠀    ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  
- ⠀ ⠀⠀ ⠀ ⠀  ⠀⠀⠀ ⠀⠀⠀ ⠀⠀ ⠀⠀ ⠀⠀<img width="200" height="200" alt="Untitled149_20261217130824" src="https://github.com/user-attachments/assets/de896cd9-cf10-4ad0-9108-d507af867446" />
+ ⠀ ⠀⠀ ⠀ ⠀  ⠀⠀⠀ ⠀⠀⠀ ⠀⠀⠀<img width="200" height="200" alt="Untitled149_20261217130824" src="https://github.com/user-attachments/assets/de896cd9-cf10-4ad0-9108-d507af867446" />
 
 
 
