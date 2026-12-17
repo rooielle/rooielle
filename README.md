@@ -9,7 +9,7 @@ ___
 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀art in prof & readme: me . 
 
 ⠀  ⠀ ⠀ ⠀  ⠀ ⠀    ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  
- ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀<img width="200" height="200" alt="Untitled149_20261217130824" src="https://github.com/user-attachments/assets/475d124b-b567-46b8-b85b-c0e21a56aa53" />
+ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀<img width="200" height="200" alt="Untitled149_20261217130824" src="https://github.com/user-attachments/assets/475d124b-b567-46b8-b85b-c0e21a56aa53" />
 
 
 ___
