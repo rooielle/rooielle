@@ -3,7 +3,7 @@ ___
   <img width="3999" height="3900" alt="Untitled135_20261213115254" src="https://github.com/user-attachments/assets/b67a547d-bc84-4f5f-9823-c24b46f2aee4" />
 
 
-![](https://komarev.com/ghpvc/?username=rooielleusername&color=BA0100&label=chili)
+![](https://komarev.com/ghpvc/?username=rooielleusername&color=BA0100&label=ᶜʰⁱˡⁱ)
 
 
   art in prof & readme: me . 
