@@ -1,6 +1,6 @@
-___  
-  
-  <img width="3999" height="3900" alt="Untitled135_20261213115254" src="https://github.com/user-attachments/assets/b67a547d-bc84-4f5f-9823-c24b46f2aee4" />
+<img width="2630" height="2565" alt="Untitled151_20261217132139" src="https://github.com/user-attachments/assets/bef26911-e954-4685-a1ae-6e4531d1f195" />
+
+
 
 
 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀  ⠀ ⠀ ⠀![](https://komarev.com/ghpvc/?username=rooielleusername&color=BA0100&label=ᶜʰⁱˡⁱ)
