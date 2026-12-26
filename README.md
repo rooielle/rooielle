@@ -3,18 +3,17 @@
 
 
 
+<div align=center>
+ 
+ ![](https://komarev.com/ghpvc/?username=rooielleusername&color=BA0100&label=ᶜʰⁱˡⁱ)
 
+<div align=center>
 
-⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀ ⠀  ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀  ⠀![](https://komarev.com/ghpvc/?username=rooielleusername&color=BA0100&label=ᶜʰⁱˡⁱ)
-
-
-⠀ ⠀ ⠀ ⠀  ⠀⠀⠀ ⠀⠀ ⠀⠀⠀ ⠀⠀⠀art in prof & readme: me . 
+art in prof & readme: me . 
 
 ⠀  ⠀ ⠀ ⠀  ⠀ ⠀    ⠀ ⠀ ⠀  ⠀ ⠀  ⠀  ⠀ ⠀ ⠀  ⠀ ⠀  
  ⠀ ⠀⠀ ⠀ ⠀  ⠀⠀⠀ ⠀⠀⠀ ⠀⠀⠀
 
 
-
+<div align=center>
 ___
-⠀ ⠀ ⠀ ⠀⠀⠀⠀ ⠀ ⠀⠀[color this tree](https://colormytree.me/2026/01KBH3X69FYQ32QQTA4AXJ6W0Z) —
-     [新book](https://rooielle.atabook.org/)   ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀  ⠀ ⠀  ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀ ⠀ ⠀
